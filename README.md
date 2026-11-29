@@ -54,15 +54,9 @@ The analysis script downloads the GEO series matrices and GPL96 annotation into 
 - `results/`: sample manifests, result tables, and final figures
 - `presentation/`: presentation deck and speaker notes
 
-## Presentation split
+## Limitations
 
-- Kareem: project motivation, datasets, sample pairing, and analysis workflow
-- Veedhi: dataset results, matched-patient examples, cross-dataset validation, conclusion, and limitations
-- Both: questions
-
-## Interpretation and limits
-
-The agreement between independent cohorts supports a reproducible lung adenocarcinoma expression signature, but this is an observational class project. It uses processed microarray data from one older platform, does not adjust for clinical covariates, and does not establish that any gene causes cancer. The results are not a medical or diagnostic tool.
+We used processed microarray data from two studies using the same platform. We did not account for clinical factors such as age or smoking history. Our results show associations between gene expression and lung cancer, but they do not prove that these genes cause cancer.
 
 ## Data sources
 
